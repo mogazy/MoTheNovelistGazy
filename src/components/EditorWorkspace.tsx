@@ -21,6 +21,8 @@ import {
   Check,
   Loader2,
 } from 'lucide-react';
+import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
 import {
   AppLanguage,
   EditorSettings,
@@ -1051,8 +1053,10 @@ export function EditorWorkspace({
                 <span>{t.grammarChecking}</span>
               </div>
             ) : (
-              <div className="whitespace-pre-wrap leading-relaxed text-[13px]">
-                {grammar.result}
+              <div className="markdown-body leading-relaxed text-[13px]">
+                <ReactMarkdown remarkPlugins={[remarkGfm]}>
+                  {grammar.result}
+                </ReactMarkdown>
               </div>
             )}
           </div>

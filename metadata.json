@@ -1,0 +1,6 @@
+{
+  "name": "محرر القصص والروايات",
+  "description": "مساحة كتابة عربية هادئة وعصرية لتأليف القصص والروايات مع إدارة الصفحات والشخصيات والمشاهد والملاحظات والتصدير إلى Word وHTML وTXT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

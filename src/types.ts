@@ -153,7 +153,7 @@ export function createDefaultSettings(): EditorSettings {
 
 export function createInitialState(): ProjectState {
   return {
-    title: 'رواية بلا عنوان',
+    title: 'Title العنوان',
     pages: [{ id: genId(), title: '', html: '' }],
     currentPageIndex: 0,
     characters: [],

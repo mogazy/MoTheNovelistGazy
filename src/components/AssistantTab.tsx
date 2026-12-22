@@ -2,6 +2,8 @@ import { useState } from 'react';
 import { Send, Trash2, Settings, Loader2 } from 'lucide-react';
 import { AssistantEntry, EditorSettings } from '../types';
 import { TranslationDict } from '../i18n';
+import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
 
 interface AssistantTabProps {
   t: TranslationDict;
@@ -123,6 +125,11 @@ export function AssistantTab({
                 </span>
               </div>
               <div className="text-sm whitespace-pre-wrap leading-relaxed">{item.a}</div>
+              <div className="markdown-body text-sm leading-relaxed">
+                <ReactMarkdown remarkPlugins={[remarkGfm]}>
+                  {item.a}
+                </ReactMarkdown>
+              </div>
             </article>
           ))}
         </div>
